@@ -100,3 +100,13 @@ define_mgk(
     vendor = "nothing",
 )
 
+load("//vendor/mediatek/bazel_mgk_rules:mgk_dist.bzl", "define_mgk_dist")
+load(":mt6878_dist_files.bzl", "MT6878_DIST_FILES")
+
+define_mgk_dist(
+    name = "mt6878",
+    project = "mgk_64_k61",
+    files = MT6878_DIST_FILES,
+    common_modules = mgk_64_k61_common_modules,
+    common_user_modules = mgk_64_k61_common_user_modules,
+)
