@@ -6,7 +6,7 @@ load(":kernel/kleaf/mgk_modules.bzl",
      "mgk_module_user_outs"
 )
 
-DEFCONFIG_OVERLAYS = "Tetris.config lineage.config"
+DEFCONFIG_OVERLAYS = "Tetris.config"
 
 mgk_64_k61_defconfig = "mgk_64_k61_defconfig"
 
