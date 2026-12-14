@@ -94,7 +94,7 @@ mgk_64_k61_module_outs = [
     "fs/ntfs3/ntfs3.ko",
 ]
 
-mgk_64_k61_common_modules = mgk_module_outs + mgk_64_k61_module_outs
+mgk_64_k61_common_modules = mgk_module_outs
 mgk_64_k61_common_eng_modules = mgk_module_outs + mgk_module_eng_outs + mgk_64_k61_module_outs
 mgk_64_k61_common_userdebug_modules = mgk_module_outs + mgk_module_userdebug_outs + mgk_64_k61_module_outs
 mgk_64_k61_common_user_modules = mgk_module_outs + mgk_module_user_outs + mgk_64_k61_module_outs
